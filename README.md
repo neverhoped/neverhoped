@@ -1,16 +1,14 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.svg" alt="neverhoped, always building" width="100%">
+</p>
 
-<!--
-**neverhoped/neverhoped** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <i>
+  no one claps at 3am,<br>
+  i break it, then i build again.<br>
+  don't wait for me, don't wish me well,<br>
+  i'm building something. time will tell.
+  </i>
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">🕸️ 🖤 🕸️</p>
